@@ -30,5 +30,8 @@
     "tslib": "^2.8.1",
     "tsx": "^4.23.15",
     "typescript": "^5.7.3"
+  },
+  "resolutions": {
+    "tar": "^8.0.0"
   }
 }
